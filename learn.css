@@ -1,0 +1,35 @@
+/* "Learn first" cards (learn.js) */
+.dialog.learn { max-width: 620px; text-align: start; max-height: 92vh; overflow-y: auto; }
+.learn-kicker { margin: 0 0 .2rem; color: var(--accent-text); font-weight: 800; font-size: .95rem; }
+.dialog.learn h2 { margin: .1rem 0 .6rem; }
+.learn-p { margin: .35rem 0; font-size: 1.12rem; line-height: 1.75; }
+.learn-try { margin: .8rem 0 .3rem; font-weight: 800; color: var(--accent-text); }
+.learn-remember { margin: .8rem 0 .2rem; padding: .55rem .8rem; border-radius: 12px; background: var(--accent2-tint); color: var(--accent2-ink); font-weight: 700; }
+.demo { background: var(--soft); border: 2px solid var(--line); border-radius: 16px; padding: .8rem; }
+.demo-cv { display: block; width: 100%; }
+.demo-cap { min-height: 2.6em; margin: .5rem 0 .2rem; font-weight: 700; line-height: 1.6; }
+.demo-row { display: flex; gap: .5rem; flex-wrap: wrap; }
+.demo-row .btn { flex: 1 1 160px; }
+.demo-stage { position: relative; height: 150px; display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.demo-obj { font-size: 92px; line-height: 1; display: inline-block; }
+.demo-obj.shake { animation: lrn-shake .09s linear infinite alternate; }
+@keyframes lrn-shake { from { transform: translateX(-5px) rotate(-2deg); } to { transform: translateX(5px) rotate(2deg); } }
+.demo-waves { font-size: 48px; font-weight: 800; color: var(--accent2); opacity: 0; letter-spacing: -6px; }
+.demo-waves.on { opacity: 1; animation: lrn-wave .5s ease-out infinite; }
+@keyframes lrn-wave { from { transform: translateX(0); opacity: 1; } to { transform: translateX(-22px); opacity: .2; } }
+.demo-stage.scale { flex-direction: column; justify-content: flex-end; }
+.scale .beam { position: relative; width: 240px; height: 8px; background: var(--ink); border-radius: 4px; transition: transform .8s ease; margin-bottom: 0; }
+.scale .beam.tilt { transform: rotate(9deg); }
+.scale .pan { position: absolute; bottom: 8px; width: 70px; text-align: center; }
+.scale .pan.l { inset-inline-start: -10px; } .scale .pan.r { inset-inline-end: -10px; }
+.scale .bl, .scale .br { display: inline-block; font-size: 30px; transition: font-size .8s ease; }
+.scale .bl.big { font-size: 68px; }
+.scale .post { width: 10px; height: 60px; background: var(--ink); border-radius: 4px; }
+.demo-clock { margin: 0 0 .4rem; font-weight: 800; font-size: 1.2rem; }
+.demo-race { display: grid; gap: .35rem; }
+.demo-race .lane { position: relative; height: 58px; border-bottom: 3px dashed var(--line); background: var(--surface); border-radius: 10px; }
+.demo-race .runner { position: absolute; inset-inline-start: 0; top: 2px; font-size: 32px; transform: scaleX(1); }
+.demo-race .flag { position: absolute; inset-inline-end: 4px; top: 4px; font-size: 26px; }
+.demo-race .res { position: absolute; inset-inline-start: 8px; bottom: 2px; font-size: .85rem; font-weight: 800; color: var(--accent-text); }
+.relearn { margin-inline-start: auto; }
+@media (prefers-reduced-motion: reduce) { .demo-obj.shake, .demo-waves.on { animation: none; } }
