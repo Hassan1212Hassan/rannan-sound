@@ -840,7 +840,7 @@ window.SITE = {
       "shuffle": false
      }
     ],
-    "environment": "preset: checkerboard; skyType: gradient; skyColor: #CFE0F7; horizonColor: #FFFFFF; ground: flat; groundTexture: checkerboard; groundColor: #C7D5EA; groundColor2: #A9BEDD; dressing: cubes; dressingAmount: 14; dressingColor: #FF8A3D; dressingVariance: 1 2 1; lighting: distant; lightPosition: 0.35 1 -0.55; shadow: false; fog: 0.04; flatShading: true; grid: none"
+    "environment": "lab"
    }
   },
   {
